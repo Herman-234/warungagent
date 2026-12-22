@@ -1,0 +1,20 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WarungAgent — Open Agentic Web</title>
+<link rel="agent-manifest" href="./agent-manifest.json"></head>
+<body style="font-family:system-ui;max-width:640px;margin:2rem auto;padding:0 1rem">
+<h1>WarungAgent</h1>
+<p>An open agentic website for Indonesian micro-shops. The agent network below is
+published as data (<a href="./agent-network.json">agent-network.json</a>,
+<a href="./agent-manifest.json">agent-manifest.json</a>) and runs entirely in your
+browser via <a href="./runtime.js">runtime.js</a> — no server, no account.</p>
+<p id="net">Loading network…</p>
+<input id="q" style="width:75%" placeholder="harga beras? / stok minyak? / paket beras gula kopi">
+<button id="ask">Ask agent</button>
+<pre id="out" style="white-space:pre-wrap;background:#f4f4f4;padding:1rem"></pre>
+<details><summary>Optional: bring your own LLM key</summary>
+<p>Visitors may configure their own OpenAI-compatible endpoint and key; it is kept
+only in page memory and never sent to this site. The deterministic agents above
+work with no key at all.</p></details>
+<script type="module" src="./runtime.js"></script>
+</body></html>
